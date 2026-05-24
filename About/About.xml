@@ -1,0 +1,30 @@
+<ModMetaData>
+    <name>Kraltechs Odyssey</name>
+    <author>kahirdragoon</author>
+    <packageId>kahirdragoon.kraltechsodyssey</packageId>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <description>Kraltech x Odyssey
+Makes the MechHive use kraltech mechs.
+    </description>
+    <modDependencies>
+        <li>
+            <packageId>kraltechindustries.nexus</packageId>
+            <displayName>Kraltech Industries</displayName>
+            <steamWorkshopUrl>steam://https://steamcommunity.com/sharedfiles/filedetails/?id=3625664332</steamWorkshopUrl>
+            <alternativePackageIds IgnoreIfNoMatchingField="True">
+                <li>snow.kraltechindustries.rebalanced</li>
+            </alternativePackageIds>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>ludeon.rimworld.royalty</li>
+        <li>ludeon.rimworld.ideology</li>
+        <li>ludeon.rimworld.biotech</li>
+        <li>ludeon.rimworld.anomaly</li>
+        <li>ludeon.rimworld.odyssey</li>
+        <li>kraltechindustries.nexus</li>
+        <li>snow.kraltechindustries.rebalanced</li>
+    </loadAfter>
+</ModMetaData>

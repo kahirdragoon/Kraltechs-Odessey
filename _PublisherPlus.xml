@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+  <Preview>E:\SteamLibrary\steamapps\common\RimWorld\Mods\Kraltechs Odessey\About\Preview.jpg</Preview>
+  <Excluded>
+    <exclude>.gitignore</exclude>
+    <exclude>1.6\Assemblies\.gitkeep</exclude>
+    <exclude>CLAUDE.md</exclude>
+    <exclude>Defs\.gitkeep</exclude>
+    <exclude>Languages</exclude>
+    <exclude>Source\KraltechsOdyssey\obj</exclude>
+    <exclude>Textures</exclude>
+  </Excluded>
+</Configuration>

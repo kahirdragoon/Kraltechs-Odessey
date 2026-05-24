@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAttributeSet">
+    <xpath>//SketchResolverDef[defName="MechhiveGuardOutpost"]/resolver</xpath>
+    <attribute>Class</attribute>
+    <value>KraltechsOdyssey.SketchResolver_KraltechMechhiveGuardOutpost</value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/PrefabDef[defName="CerebrexCore"]/things</xpath>
+    <value>
+      <things>
+        <MechhiveAssembler>
+          <positions>
+            <li>(2, 0, 2)</li>
+            <li>(43, 0, 2)</li>
+            <li>(7, 0, 7)</li>
+            <li>(38, 0, 7)</li>
+            <li>(7, 0, 38)</li>
+            <li>(38, 0, 38)</li>
+            <li>(2, 0, 43)</li>
+            <li>(43, 0, 43)</li>
+          </positions>
+        </MechhiveAssembler>
+        <MechPylon>
+          <rects>
+            <li>(20,6,20,6)</li>
+            <li>(26,6,26,6)</li>
+            <li>(20,14,20,14)</li>
+            <li>(26,14,26,14)</li>
+            <li>(15,15,15,15)</li>
+            <li>(31,15,31,15)</li>
+            <li>(6,20,6,20)</li>
+            <li>(14,20,14,20)</li>
+            <li>(32,20,32,20)</li>
+            <li>(40,20,40,20)</li>
+            <li>(6,26,6,26)</li>
+            <li>(14,26,14,26)</li>
+            <li>(32,26,32,26)</li>
+            <li>(40,26,40,26)</li>
+            <li>(15,31,15,31)</li>
+            <li>(31,31,31,31)</li>
+            <li>(20,32,20,32)</li>
+            <li>(26,32,26,32)</li>
+            <li>(20,40,20,40)</li>
+            <li>(26,40,26,40)</li>
+          </rects>
+        </MechPylon>
+        <Barricade>
+          <rects>
+            <li>(17,17,19,17)</li>
+            <li>(27,17,29,17)</li>
+            <li>(17,18,17,19)</li>
+            <li>(29,18,29,19)</li>
+            <li>(19,19,20,19)</li>
+            <li>(26,19,27,19)</li>
+            <li>(19,20,19,20)</li>
+            <li>(27,20,27,20)</li>
+            <li>(19,26,19,27)</li>
+            <li>(27,26,27,27)</li>
+            <li>(17,27,17,29)</li>
+            <li>(20,27,20,27)</li>
+            <li>(26,27,26,27)</li>
+            <li>(29,27,29,29)</li>
+            <li>(18,29,19,29)</li>
+            <li>(27,29,28,29)</li>
+          </rects>
+          <stuff>Steel</stuff>
+        </Barricade>
+        <Turret_AutoMechLaserBlaster>
+          <positions>
+            <li>(17, 0, 12)</li>
+            <li>(12, 0, 17)</li>
+            <li>(33, 0, 28)</li>
+            <li>(28, 0, 33)</li>
+          </positions>
+        </Turret_AutoMechLaserBlaster>
+        <Turret_AutoMechChaingun>
+          <positions>
+            <li>(20, 0, 17)</li>
+            <li>(25, 0, 17)</li>
+            <li>(17, 0, 20)</li>
+            <li>(28, 0, 20)</li>
+            <li>(17, 0, 25)</li>
+            <li>(28, 0, 25)</li>
+            <li>(20, 0, 28)</li>
+            <li>(25, 0, 28)</li>
+          </positions>
+        </Turret_AutoMechChaingun>
+        <MechanoidProcessor>
+          <positions>
+            <li>(7, 0, 2)</li>
+            <li>(38, 0, 2)</li>
+            <li>(2, 0, 7)</li>
+            <li>(43, 0, 7)</li>
+            <li>(2, 0, 38)</li>
+            <li>(43, 0, 38)</li>
+            <li>(7, 0, 43)</li>
+            <li>(38, 0, 43)</li>
+          </positions>
+        </MechanoidProcessor>
+        <Turret_AutoInferno>
+          <positions>
+            <li>(12, 0, 12)</li>
+            <li>(33, 0, 12)</li>
+            <li>(12, 0, 33)</li>
+            <li>(33, 0, 33)</li>
+          </positions>
+        </Turret_AutoInferno>
+        <Turret_AutoMechChargeCannon>
+          <positions>
+            <li>(28, 0, 12)</li>
+            <li>(33, 0, 17)</li>
+            <li>(12, 0, 28)</li>
+            <li>(17, 0, 33)</li>
+          </positions>
+        </Turret_AutoMechChargeCannon>
+      </things>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="MechhiveAssembler"]/comps/li[@Class="CompProperties_MechhiveAssembler"]/options</xpath>
+    <value>
+
+      <!-- Light variants (selectionWeight 12–15) -->
+      <Mech_MilitorDrone>10</Mech_MilitorDrone>
+      <Mech_MilitorAdvanced>10</Mech_MilitorAdvanced>
+
+      <!-- Mid-tier: combatPower ~500 (selectionWeight 5) -->
+      <Mech_Pestilence>5</Mech_Pestilence>
+      <Mech_HydraulicKnight>5</Mech_HydraulicKnight>
+      <Mech_AlphaTermite>5</Mech_AlphaTermite>
+
+      <!-- Mid-tier: combatPower ~700 (selectionWeight 4) -->
+      <Mech_DragonKnight>4</Mech_DragonKnight>
+      <Mech_AlphaLancer>4</Mech_AlphaLancer>
+      <Mech_AlphaScyther>4</Mech_AlphaScyther>
+      <Mech_AlphaTesseron>4</Mech_AlphaTesseron>
+
+      <!-- Mid-tier: combatPower ~900 (selectionWeight 3) -->
+      <Mech_HydraulicPaladin>3</Mech_HydraulicPaladin>
+      <Mech_Psionic>3</Mech_Psionic>
+      <Mech_AlphaPikeman>3</Mech_AlphaPikeman>
+
+      <!-- Heavy: combatPower 1000–1500 (selectionWeight 2) -->
+      <Mech_AlphaCentipede>2</Mech_AlphaCentipede>
+      <Mech_HydraulicGuardian>2</Mech_HydraulicGuardian>
+      <Mech_MechaSamurai>2</Mech_MechaSamurai>
+      <Mech_Valkyrian>2</Mech_Valkyrian>
+
+    </value>
+  </Operation>
+
+    <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName = "Mechanoid"]/pawnGroupMakers</xpath>
+    <value>
+      <!-- Tier 1: light -->
+      <li MayRequire="Ludeon.RimWorld.Biotech">
+        <kindDef>KROD_KraltechMechHive</kindDef>
+        <commonality>10</commonality>
+        <options>
+          <Mech_AlphaScyther>15</Mech_AlphaScyther>
+          <Mech_AlphaLancer>15</Mech_AlphaLancer>
+          <Mech_MilitorAdvanced>10</Mech_MilitorAdvanced>
+        </options>
+      </li>
+      <!-- Tier 2: medium -->
+      <li>
+        <kindDef>KROD_KraltechMechHive</kindDef>
+        <commonality>20</commonality>
+        <options>
+          <Mech_AlphaTesseron>8</Mech_AlphaTesseron>
+          <Mech_HydraulicPaladin>5</Mech_HydraulicPaladin>
+          <Mech_DragonKnight>5</Mech_DragonKnight>
+          <Mech_HydraulicKnight>5</Mech_HydraulicKnight>
+          <Mech_Psionic>4</Mech_Psionic>
+          <Mech_AlphaPikeman>8</Mech_AlphaPikeman>
+          <Mech_AlphaTermite>5</Mech_AlphaTermite>
+        </options>
+      </li>
+      <!-- Tier 3: heavy -->
+      <li>
+        <kindDef>KROD_KraltechMechHive</kindDef>
+        <commonality>10</commonality>
+        <options>
+          <Mech_AlphaCentipede>3</Mech_AlphaCentipede>
+          <Mech_HydraulicGuardian>2</Mech_HydraulicGuardian>
+          <Mech_MechaSamurai>3</Mech_MechaSamurai>
+          <Mech_Valkyrian>2</Mech_Valkyrian>
+        </options>
+      </li>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ThingDef[defName="AncientMechGestatorTank"]/comps/li[@Class="CompProperties_MechGestatorTank"]/mechKindOptions</xpath>
+    <value>
+      <mechKindOptions>
+        <Mech_AlphaScyther />
+        <Mech_AlphaLancer />
+        <Mech_AlphaTesseron />
+      </mechKindOptions>
+    </value>
+  </Operation>
+
+</Patch>
