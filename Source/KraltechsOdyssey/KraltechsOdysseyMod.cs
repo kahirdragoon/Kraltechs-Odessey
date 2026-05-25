@@ -13,7 +13,17 @@ public class KraltechsOdysseyMod : Mod
     public KraltechsOdysseyMod(ModContentPack content) : base(content)
     {
         Settings = GetSettings<KraltechsOdysseySettings>();
-        new Harmony("kahirdragoon.kraltechsodyssey").PatchAll();
+        Harmony.DEBUG = true;
+        var harmony = new Harmony("kahirdragoon.kraltechsodyssey");
+        harmony.PatchAll();
+        harmony.Patch(
+            AccessTools.Method(typeof(ScenPart_PursuingMechanoids), "FireRaid"),
+            prefix: new HarmonyMethod(typeof(Patch_ScenPart_PursuingMechanoids_FireRaid), nameof(Patch_ScenPart_PursuingMechanoids_FireRaid.Prefix))
+        );
+        harmony.Patch(
+            AccessTools.Method(typeof(ScenPart_PursuingMechanoids), "FireRaid_NewTemp"),
+            prefix: new HarmonyMethod(typeof(Patch_ScenPart_PursuingMechanoids_FireRaid), nameof(Patch_ScenPart_PursuingMechanoids_FireRaid.PrefixNewTemp))
+        );
         AccessTools.Field(typeof(GenStep_OrbitalMechhive), "NumGuardOutposts")
             .SetValue(null, new IntRange(12, 15));
         AccessTools.Field(typeof(GenStep_OrbitalMechhive), "GuardOutpostPointsRange")

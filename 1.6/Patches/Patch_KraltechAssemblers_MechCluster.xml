@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="OverdrivenMechAssemblerAlpha"]/building/buildingTags</xpath>
+    <value><li>MechClusterMember</li></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="OverdrivenMechAssemblerBeta"]/building/buildingTags</xpath>
+    <value><li>MechClusterMember</li></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="OverdrivenMechAssemblerGamma"]/building/buildingTags</xpath>
+    <value><li>MechClusterMember</li></value>
+  </Operation>
+
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="OverdrivenMechAssemblerUltima"]/building/buildingTags</xpath>
+    <value><li>MechClusterMember</li></value>
+  </Operation>
+
+</Patch>
